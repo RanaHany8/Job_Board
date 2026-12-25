@@ -1,0 +1,39 @@
+# Environment secrets (keep example templates)
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.production.example
+
+# Dependencies and generated builds
+**/vendor/
+**/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/jobs.png
+backend/public/build/
+backend/public/hot
+
+# Laravel runtime data and uploaded files
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+backend/storage/app/private/**
+backend/storage/app/public/**
+backend/public/storage
+backend/bootstrap/cache/*.php
+!backend/bootstrap/cache/.gitignore
+
+# Local databases and caches
+*.sqlite
+*.sqlite-*
+*.db
+.phpunit.result.cache
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

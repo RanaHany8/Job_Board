@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="lavender" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17182d"/>
+      <stop offset="0.45" stop-color="#343052"/>
+      <stop offset="1" stop-color="#765b86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="18%" r="70%">
+      <stop stop-color="#c9b7df" stop-opacity=".42"/>
+      <stop offset=".5" stop-color="#8d79ad" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#1b1a31" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d8d0e8" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#9280a8" stop-opacity=".28"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#lavender)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+
+  <!-- Soft window and calm office light -->
+  <rect x="1120" y="120" width="620" height="620" rx="28" fill="#24233b" opacity=".72"/>
+  <rect x="1150" y="150" width="560" height="560" rx="18" fill="url(#window)"/>
+  <g stroke="#eeeaf5" stroke-opacity=".22" stroke-width="12">
+    <path d="M1336 150v560"/><path d="M1525 150v560"/>
+    <path d="M1150 430h560"/>
+  </g>
+
+  <circle cx="1460" cy="320" r="150" fill="#f1ebf7" opacity=".14" filter="url(#soft)"/>
+  <circle cx="315" cy="760" r="380" fill="#a792bb" opacity=".11" filter="url(#soft)"/>
+
+  <!-- Minimal desk silhouette -->
+  <g opacity=".72">
+    <rect x="180" y="690" width="1080" height="32" rx="16" fill="#151625"/>
+    <rect x="260" y="718" width="24" height="260" rx="12" fill="#151625"/>
+    <rect x="1120" y="718" width="24" height="260" rx="12" fill="#151625"/>
+    <rect x="520" y="520" width="330" height="170" rx="18" fill="#242438" stroke="#d8cee8" stroke-opacity=".12" stroke-width="3"/>
+    <rect x="548" y="548" width="274" height="116" rx="8" fill="#817596" opacity=".45"/>
+    <rect x="660" y="682" width="50" height="18" rx="9" fill="#242438"/>
+  </g>
+
+  <!-- Decorative profile and plant shapes -->
+  <g opacity=".62">
+    <circle cx="900" cy="580" r="44" fill="#cfc3dc"/>
+    <rect x="838" y="620" width="124" height="70" rx="62" fill="#cfc3dc"/>
+    <rect x="102" y="600" width="180" height="90" rx="45" fill="#242438"/>
+    <path d="M145 600c-34-82 18-142 58-76-6-86 70-100 72-18 44-56 94-14 50 58" fill="#66705f" opacity=".52"/>
+  </g>
+
+  <rect width="1920" height="1080" fill="#111126" opacity=".18"/>
+  <rect y="820" width="1920" height="260" fill="#17172a" opacity=".32"/>
+</svg>
